@@ -608,3 +608,9 @@ DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,jasper.ai
+
+#> muse
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,meta.com
