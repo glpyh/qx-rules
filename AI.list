@@ -610,7 +610,20 @@ DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,jasper.ai
 
 #> muse
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,museai.com
-DOMAIN-SUFFIX,ecto1.ai
-DOMAIN-SUFFIX,meta.com
+
+DOMAIN-SUFFIX, muse.ai
+DOMAIN-SUFFIX, museai.com
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, metaaivm.com
+DOMAIN-SUFFIX, meta.com
+DOMAIN-SUFFIX, ecto1.ai
+DOMAIN-KEYWORD, muse-spark
+DOMAIN, hatch-api.meta.ai
+DOMAIN, api.meta.ai
+DOMAIN, agent.meta
+DOMAIN, auth.meta.com
+DOMAIN, meta.graph.meta.com
+DOMAIN, ep7.facebook.com
+DOMAIN, edge-metaclaw-http.c10r.facebook.com
+DOMAIN, shortwave.facebook.com
+DOMAIN, node.hatch.one
